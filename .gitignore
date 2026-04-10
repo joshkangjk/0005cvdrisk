@@ -1,0 +1,28 @@
+# Prerequisites
+*.d
+
+# Compiled Python modules
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data sets
+# We ignore the data folder so you don't push the large Kaggle CSV to GitHub
+data/
+*.csv
+
+# Keras/TensorFlow model saves
+*.keras
+*.h5
+
+# OS generated files
+.DS_Store
+Thumbs.db
